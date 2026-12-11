@@ -9,6 +9,8 @@ layout: null
   <meta name="description" content="Research resume for {{ site.name }}.">
   <title>{{ site.name }} | Research Resume</title>
   <link href="./css/resume.css" rel="stylesheet">
+  <link href="./css/email.css" rel="stylesheet">
+  <script defer src="./js/email.js?v=contact-reveal"></script>
 </head>
 
 <body>
@@ -27,7 +29,7 @@ layout: null
       </div>
       <div class="contact">
         <a href="{{ site.url }}">sifeiliu.net</a>
-        <a href="mailto:{{ site.email_user }}@{{ site.email_domain }}">{{ site.email_user }}@{{ site.email_domain }}</a>
+        <button type="button" class="email-contact" data-email-code="{{ site.email_code | escape }}" hidden>Show email</button>
         <a href="https://scholar.google.com/citations?user={{ site.google_scholar }}">Google Scholar</a>
         <span>Santa Clara, California</span>
       </div>

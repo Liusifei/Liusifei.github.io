@@ -11,8 +11,9 @@ layout: null
   <link href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@600;700&family=Noto+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link href="./css/fontawesome.all.min.css" rel="stylesheet">
   <link href="./css/cv.css" rel="stylesheet">
+  <link href="./css/email.css" rel="stylesheet">
   <script defer src="./js/fontawesome.all.min.js"></script>
-  <script defer src="./js/email.js"></script>
+  <script defer src="./js/email.js?v=contact-reveal"></script>
 </head>
 
 <body class="cv-site">
@@ -30,9 +31,7 @@ layout: null
         <a href="{{ '/resume.html' | relative_url }}"><i class="fas fa-file-alt"></i> Research Resume</a>
         <a href="{{ '/Sifei_Liu_Resume.pdf' | relative_url }}"><i class="fas fa-file-pdf"></i> PDF</a>
         <a href="https://scholar.google.com/citations?user={{ site.google_scholar }}"><i class="fas fa-graduation-cap"></i> Google Scholar</a>
-        <a class="js-email" href="#" data-user="{{ site.email_user }}" data-domain="{{ site.email_domain }}">
-          <i class="fas fa-envelope"></i> <span class="js-email-text"></span>
-        </a>
+        <button type="button" class="email-contact" data-email-code="{{ site.email_code | escape }}" hidden>Show email</button>
       </nav>
     </div>
   </header>

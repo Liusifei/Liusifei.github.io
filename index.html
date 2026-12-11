@@ -33,9 +33,10 @@ layout: null
   <link href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css" rel="stylesheet">
   <link href="{{ '/css/bulma.min.css' | relative_url }}" rel="stylesheet">
   <link href="{{ '/css/index.css' | relative_url }}?v=20261002-robotics-tutorial" rel="stylesheet">
+  <link href="{{ '/css/email.css' | relative_url }}" rel="stylesheet">
 
   <script defer src="{{ '/js/icons.js' | relative_url }}?v=20260929-lazy-media"></script>
-  <script defer src="{{ '/js/email.js' | relative_url }}"></script>
+  <script defer src="{{ '/js/email.js' | relative_url }}?v=contact-reveal"></script>
   <script defer src="{{ '/js/index.js' | relative_url }}?v=20260929-lazy-media"></script>
 </head>
 
@@ -302,9 +303,7 @@ layout: null
         <a class="external-link" href="https://scholar.google.com/citations?user={{ site.google_scholar }}">
           <i class="ai ai-google-scholar"></i>
         </a>
-        <a class="external-link js-email" href="#" data-user="{{ site.email_user }}" data-domain="{{ site.email_domain }}">
-          <i class="fas fa-envelope"></i>
-        </a>
+        <button type="button" class="email-contact" data-email-code="{{ site.email_code | escape }}" hidden>Show email</button>
       </div>
       <div class="columns is-centered has-text-centered">
         <div class="column is-8">
